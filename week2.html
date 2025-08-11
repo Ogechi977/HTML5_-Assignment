@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multi-Section Web Page Example</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+        header, nav, section, footer {
+            padding: 20px;
+        }
+        header {
+            background: #333;
+            color: white;
+            text-align: center;
+        }
+        nav {
+            background: #eee;
+        }
+        nav a {
+            margin-right: 15px;
+            text-decoration: none;
+            color: #333;
+        }
+        section {
+            border-bottom: 1px solid #ccc;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+        table, th, td {
+            border: 1px solid #666;
+        }
+        th, td {
+            padding: 8px;
+            text-align: left;
+        }
+        form {
+            max-width: 500px;
+            margin: 20px auto;
+            background: #f4f4f4;
+            padding: 20px;
+            border-radius: 5px;
+        }
+        fieldset {
+            margin-bottom: 15px;
+            border: 1px solid #aaa;
+            padding: 10px;
+        }
+        legend {
+            font-weight: bold;
+        }
+        label {
+            display: block;
+            margin: 8px 0 4px;
+        }
+        input, select, textarea, button {
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 10px;
+            box-sizing: border-box;
+        }
+        footer {
+            text-align: center;
+            background: #333;
+            color: white;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>My Multi-Section Web Page</h1>
+    <p>Showcasing Lists, Tables, Media, and Forms</p>
+</header>
+
+<nav>
+    <a href="#lists">Lists</a>
+    <a href="#tables">Tables</a>
+    <a href="#media">Media</a>
+    <a href="#form">Form</a>
+</nav>
+
+<section id="lists">
+    <h2>Lists</h2>
+    <h3>Favorite Fruits (Unordered List)</h3>
+    <ul>
+        <li>Apple</li>
+        <li>Banana</li>
+        <li>Mango</li>
+    </ul>
+
+    <h3>Steps to Bake a Cake (Ordered List)</h3>
+    <ol>
+        <li>Preheat the oven</li>
+        <li>Mix the ingredients</li>
+        <li>Bake for 30 minutes</li>
+        <li>Let it cool and serve</li>
+    </ol>
+</section>
+
+<section id="tables">
+    <h2>Tables</h2>
+    <table>
+        <tr>
+            <th>Country</th>
+            <th>Capital</th>
+            <th>Population (Millions)</th>
+        </tr>
+        <tr>
+            <td>Kenya</td>
+            <td>Nairobi</td>
+            <td>54</td>
+        </tr>
+        <tr>
+            <td>Canada</td>
+            <td>Ottawa</td>
+            <td>38</td>
+        </tr>
+        <tr>
+            <td>Japan</td>
+            <td>Tokyo</td>
+            <td>126</td>
+        </tr>
+    </table>
+</section>
+
+<section id="media">
+    <h2>Media</h2>
+    <h3>Image</h3>
+    <img src="https://via.placeholder.com/400x200" alt="Placeholder Image" width="400">
+
+    <h3>Audio</h3>
+    <audio controls>
+        <source src="sample.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+
+    <h3>Video</h3>
+    <video width="400" controls>
+        <source src="sample.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+</section>
+
+<section id="form">
+    <h2>Contact Form</h2>
+    <form action="#" method="post">
+        
+        <fieldset>
+            <legend>Personal Information</legend>
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="fullname" required minlength="3" placeholder="John Doe">
+
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email" required placeholder="example@email.com">
+
+            <label for="phone">Phone Number:</label>
+            <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" placeholder="0712345678">
+        </fieldset>
+
+        <fieldset>
+            <legend>Message Details</legend>
+            <label for="subject">Subject:</label>
+            <input type="text" id="subject" name="subject" required>
+
+            <label for="message">Your Message:</label>
+            <textarea id="message" name="message" rows="4" required minlength="10"></textarea>
+        </fieldset>
+
+        <fieldset>
+            <legend>Preferences</legend>
+            <label for="contact-method">Preferred Contact Method:</label>
+            <select id="contact-method" name="contactmethod" required>
+                <option value="">--Select--</option>
+                <option value="email">Email</option>
+                <option value="phone">Phone</option>
+            </select>
+
+            <label>
+                <input type="checkbox" name="newsletter"> Subscribe to Newsletter
+            </label>
+        </fieldset>
+
+        <button type="submit">Submit</button>
+    </form>
+</section>
+
+<footer>
+    <p>&copy; 2025 Multi-Section Web Page Example</p>
+</footer>
+
+</body>
+</html>
